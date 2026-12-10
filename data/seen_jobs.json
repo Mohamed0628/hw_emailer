@@ -535,6 +535,13 @@
     "title": "Electrical Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-avav-avav-9037?s=gh-internships-2027"
   },
+  "09f7afe2dc72ef1f": {
+    "company": "Danaher",
+    "first_seen": "2026-12-10",
+    "requisition_id": null,
+    "title": "Hardware Engineer Intern",
+    "url": "https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322349?s=gh-internships-2027"
+  },
   "0a058198a919a0a9": {
     "company": "Northrop Grumman",
     "first_seen": "2026-11-03",
@@ -1024,12 +1031,6 @@
     "first_seen": "2026-08-26",
     "title": "Associate Electrical Engineer",
     "url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Associate-Electrical-Engineer_30216541"
-  },
-  "1189b0fddf55ee42": {
-    "company": "Medtronic",
-    "first_seen": "2026-08-11",
-    "title": "Systems Engineer II",
-    "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Fort-Worth-Texas-United-States-of-America/Systems-Engineer-II_R73712-1"
   },
   "118f8b96f0feff8c": {
     "company": "Anduril",
@@ -1739,12 +1740,6 @@
     "title": "Electrical Engineer Intern (Spring 2027)",
     "url": "https://www.zipline.com/open-roles?gh_jid=7903708003"
   },
-  "1fa7234cbef66a76": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-11",
-    "title": "Manufacturing Engineer, AI Satellites (Starmind)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8697063002?gh_jid=8697063002"
-  },
   "1fc54d553f75306b": {
     "company": "Rocket Lab",
     "first_seen": "2026-09-18",
@@ -2414,12 +2409,6 @@
     "title": "Robotics Research Intern - Post-Training",
     "url": "https://zapply.jobs/l/d/lever-tri-186808f9-464c-4f22-9d7d-4372ef272ff0?s=gh-internships-2027"
   },
-  "2a58130dd9d32ae8": {
-    "company": "Field AI",
-    "first_seen": "2026-08-11",
-    "title": "Robotics Research Internship, Humanoi",
-    "url": "https://jobs.lever.co/field-ai/2a2c8f00-3a28-481b-882c-33cb0ec4a3a0"
-  },
   "2a75f6791f7913cf": {
     "company": "SK hynix memory solutions America",
     "first_seen": "2026-09-12",
@@ -2555,12 +2544,6 @@
     "title": "Assembly, Integration, and Test (AIT) Engineer",
     "url": "https://job-boards.greenhouse.io/spacekinetic/jobs/5453594008"
   },
-  "2d681f69fe536cc6": {
-    "company": "Penumbra",
-    "first_seen": "2026-08-11",
-    "title": "R&D Engineer II - Electrical Hardware/Embedded Systems",
-    "url": "https://jobs.lever.co/penumbrainc/fb4ae1fb-99a3-4510-a290-5e355f20dcd9"
-  },
   "2d8e518e3b95d921": {
     "company": "Freeform",
     "first_seen": "2026-08-19",
@@ -2593,12 +2576,6 @@
     "first_seen": "2026-09-10",
     "title": "Lab Intern",
     "url": "https://jobs.ashbyhq.com/terranova/fad001fb-2d4c-4a9c-b0da-b3161d66eacd"
-  },
-  "2de7aa01fcbc49c0": {
-    "company": "Field AI",
-    "first_seen": "2026-08-11",
-    "title": "Internship - Robot Control Systems (F",
-    "url": "https://jobs.lever.co/field-ai/8a3b5d4b-f88f-4704-bfdd-74e8dcd30704"
   },
   "2ded9d44c4288ca7": {
     "company": "Texas Instruments",
@@ -2640,12 +2617,6 @@
     "title": "Automation and Robotics Engineer",
     "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Automation-and-Robotics-Engineer_R-097673-1"
   },
-  "2eb21825a25f4f4f": {
-    "company": "AutoStore",
-    "first_seen": "2026-08-11",
-    "title": "Electronics and Firmware Engineer",
-    "url": "https://autostore.wd3.myworkdayjobs.com/en-US/autostore/job/Atlanta-GA-USA/Electronics-and-Firmware-Engineer_JR102601"
-  },
   "2edbf59940f82eab": {
     "company": "Relativity Space",
     "first_seen": "2026-10-15",
@@ -2686,12 +2657,6 @@
     "requisition_id": "5318040007",
     "title": "RF Engineer II",
     "url": "https://job-boards.greenhouse.io/muonspace/jobs/5318040007"
-  },
-  "2f76efc145b7f572": {
-    "company": "Blue Origin",
-    "first_seen": "2026-08-11",
-    "title": "Test Engineer II - Motion Control, Honeybee Robotics",
-    "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Longmont-CO/Test-Engineer-II---Motion-Control--Honeybee-Robotics_R69450"
   },
   "2f884eee96cc5e18": {
     "company": "Schweitzer Engineering Laboratories",
@@ -2823,12 +2788,6 @@
     "first_seen": "2026-08-24",
     "title": "Reliability Test Engineer (R5532)",
     "url": "https://jobs.lever.co/shieldai/b455a69a-a2c7-4f24-aec1-46ca5f5ec0be"
-  },
-  "32f7c46ab53d875d": {
-    "company": "Littelfuse",
-    "first_seen": "2026-08-11",
-    "title": "Control Engineer lll",
-    "url": "https://littelfuse.wd1.myworkdayjobs.com/en-US/Littelfuse-Careers/job/Piedras-Negras-PCP/Control-Engineer-lll_JR-112246-1"
   },
   "32fae91182bd9f1a": {
     "company": "Bio-Techne",
@@ -3425,12 +3384,6 @@
     "requisition_id": "1214067",
     "title": "Hardware Engineering Intern",
     "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Hardware-Engineering-Intern_1214067"
-  },
-  "3d031149933fd708": {
-    "company": "PlusAI",
-    "first_seen": "2026-08-11",
-    "title": "Robotics Systems Intern - Sensor Plat",
-    "url": "https://jobs.lever.co/plus-2/c6560f15-5446-442a-878d-b7c72606149b"
   },
   "3d21a6ea636370af": {
     "company": "Cerebras",
@@ -4204,12 +4157,6 @@
     "title": "Electrical Engineering (Substation) Intern - Spring/Summer 2027",
     "url": "https://zapply.jobs/l/d/oracle-wsp-100502?s=gh-internships-2027"
   },
-  "4a397b8ac6adb6ce": {
-    "company": "Schweitzer Engineering Laboratories",
-    "first_seen": "2026-08-11",
-    "title": "Associate Firmware Engineer",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Idaho---Boise/Associate-Firmware-Engineer_2026-22257"
-  },
   "4a7c77266d381198": {
     "company": "Samsara",
     "first_seen": "2026-11-10",
@@ -4932,12 +4879,6 @@
     "title": "Semiconductor Foundry Intern (Summer 2027)",
     "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01875840?s=gh-internships-2027"
   },
-  "5a947760e3b936f2": {
-    "company": "Applied Intuition",
-    "first_seen": "2026-08-11",
-    "title": "Firmware HIL Engineer ",
-    "url": "https://jobs.ashbyhq.com/applied/430b1bce-58d2-4c37-9a50-55e1d6ace619"
-  },
   "5a94ad4bf99b66a9": {
     "company": "Mainspring Energy",
     "first_seen": "2026-09-18",
@@ -4976,6 +4917,13 @@
     "first_seen": "2026-08-13",
     "title": "Fall 2026: SQA Automation Engineering Co-op (August to December)",
     "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4646894006"
+  },
+  "5b0920cb239ead7c": {
+    "company": "Danaher",
+    "first_seen": "2026-12-10",
+    "requisition_id": null,
+    "title": "Hardware Engineer Intern",
+    "url": "https://zapply.jobs/l/d/phenom-danaher-R1322349?s=gh-internships-2027"
   },
   "5b2150ac6c9e8bd0": {
     "company": "Muon Space",
@@ -5814,12 +5762,6 @@
     "first_seen": "2026-09-01",
     "title": "Field Service Engineer II-Orange County, CA",
     "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Orange-County/Field-Service-Engineer-II-Orange-County--CA_31160414"
-  },
-  "6c910a6ea692e98c": {
-    "company": "Submer",
-    "first_seen": "2026-08-11",
-    "title": "Junior Electrical Engineer ( Data Centre)",
-    "url": "https://job-boards.eu.greenhouse.io/submer/jobs/4948930101"
   },
   "6cb48a3c22abc488": {
     "company": "Schweitzer Engineering Laboratories",
@@ -7706,6 +7648,13 @@
     "title": "Electrical Test Engineering Co-op Intern January-June 2027",
     "url": "https://irhythmtech.wd5.myworkdayjobs.com/en-US/iRhythm/job/San-Francisco-CA/Electrical-Test-Engineering-Co-op-Intern-January-June-2027_JR1785"
   },
+  "93924e42f785e318": {
+    "company": "Northrop Grumman",
+    "first_seen": "2026-12-10",
+    "requisition_id": null,
+    "title": "2027 H/W Electronics Engineering Intern \u2013 Apopka FL",
+    "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263120?s=gh-internships-2027"
+  },
   "93a350dc7ab9ea0f": {
     "company": "Zipline",
     "first_seen": "2026-09-03",
@@ -8828,12 +8777,6 @@
     "title": "Wireless Hardware Engineer Intern",
     "url": "https://go.vansh.nyc/i"
   },
-  "ab1b6e1245b67cb7": {
-    "company": "Littelfuse",
-    "first_seen": "2026-08-11",
-    "title": "Control Engineer l",
-    "url": "https://littelfuse.wd1.myworkdayjobs.com/en-US/Littelfuse-Careers/job/Piedras-Negras-PCP/Control-Engineer-l_JR-112265-1"
-  },
   "ab37ac23144f534b": {
     "company": "Mill",
     "first_seen": "2026-09-24",
@@ -9014,12 +8957,6 @@
     "first_seen": "2026-09-04",
     "title": "Test Engineer I",
     "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Test-Engineer-I_R71687"
-  },
-  "af2e97ea2b45637c": {
-    "company": "Schweitzer Engineering Laboratories",
-    "first_seen": "2026-08-11",
-    "title": "Test Engineering Intern",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Test-Engineering-Intern_2026-22409"
   },
   "af5951afd9828b23": {
     "company": "Schweitzer Engineering Laboratories",
@@ -10047,12 +9984,6 @@
     "requisition_id": null,
     "title": "Electrical Engineering Co-op- Summer 2027",
     "url": "https://zapply.jobs/l/d/workday-abb-external-career-page-JR00051091?s=gh-internships-2027"
-  },
-  "c76d586e5382dfd6": {
-    "company": "Field AI",
-    "first_seen": "2026-08-11",
-    "title": "Robotics Research Internship-Locomoti",
-    "url": "https://jobs.lever.co/field-ai/ce04c5b3-17c3-49aa-b833-a6bebbf9d23f"
   },
   "c7765411b18f0cc2": {
     "company": "Texas Instruments",
@@ -11492,12 +11423,6 @@
     "title": "2027 Summer Intern \u2013 Research and Development - Power Electronics & Energy Conversion Systems",
     "url": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202623048?s=gh-internships-2027"
   },
-  "e0783cd778435b15": {
-    "company": "Schweitzer Engineering Laboratories",
-    "first_seen": "2026-08-11",
-    "title": "Associate Firmware Engineer",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Associate-Firmware-Engineer_2026-22257"
-  },
   "e0d2e6e29a247c8b": {
     "company": "Allegion",
     "first_seen": "2026-10-19",
@@ -12387,18 +12312,6 @@
     "requisition_id": null,
     "title": "Electrical Engineering Co-Op",
     "url": "https://zapply.jobs/l/d/workday-sonos-sonos-R2824?s=gh-internships-2027"
-  },
-  "f201224132b64aef": {
-    "company": "Trane Technologies",
-    "first_seen": "2026-08-11",
-    "title": "Controls Installation Tech Intern",
-    "url": "https://tranetechnologies.wd12.myworkdayjobs.com/en-US/Trane_Technologies_Careers/job/Atlanta-Georgia/Controls-Installation-Tech-Intern_JR-12313-1"
-  },
-  "f20bf98cc8ff6507": {
-    "company": "K2 Space",
-    "first_seen": "2026-08-11",
-    "title": "Propulsion Electrical Test Engineer",
-    "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5386564008"
   },
   "f21f4d78cc133260": {
     "company": "Hermeus",
