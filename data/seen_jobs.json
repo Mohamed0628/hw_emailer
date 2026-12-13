@@ -13,12 +13,6 @@
     "title": "Electrical Engineer Intern (Summer 2027)",
     "url": "https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b"
   },
-  "0046f75e8f239099": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Silicon Engineering",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8703552002?gh_jid=8703552002"
-  },
   "00b30a865bfc0ead": {
     "company": "Anduril",
     "first_seen": "2026-11-20",
@@ -203,6 +197,13 @@
     "title": "RF Phased Array Engineer I",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8056063003"
   },
+  "049166b2bacca490": {
+    "company": "Terranova",
+    "first_seen": "2026-12-13",
+    "requisition_id": "8d28627e-0828-4acc-833d-cf53c4cce31f",
+    "title": "Embedded Systems Intern \u2013 Summer 2027",
+    "url": "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f"
+  },
   "04b4f18d004284bc": {
     "company": "Stantec",
     "first_seen": "2026-11-26",
@@ -222,6 +223,13 @@
     "requisition_id": "2604479",
     "title": "Design Verification- Intern",
     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Petah-Tikva/Design-Verification--Intern_2604479"
+  },
+  "04f901b1405dc9fe": {
+    "company": "Cantor Fitzgerald",
+    "first_seen": "2026-12-13",
+    "requisition_id": null,
+    "title": "FPGA Technology Intern",
+    "url": "https://go.vansh.nyc/1YL"
   },
   "0518c1a993759f0a": {
     "company": "Texas Instruments",
@@ -368,12 +376,6 @@
     "requisition_id": null,
     "title": "Digital Design Engineering Intern, FPGA/ASIC",
     "url": "https://go.vansh.nyc/1Ay"
-  },
-  "078cf260056a7033": {
-    "company": "Field AI",
-    "first_seen": "2026-08-14",
-    "title": "Electrical Engineer, Robotics Hardware- Part-time Internship",
-    "url": "https://jobs.lever.co/field-ai/1049e3e1-b4ca-4996-96a5-14e933f35b44"
   },
   "07e8afd87c84f05f": {
     "company": "Applied Materials",
@@ -696,12 +698,6 @@
     "title": "Silicon Photonics Test & Characterisation Intern",
     "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240"
   },
-  "0c144c4920cd9e7d": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696490002?gh_jid=8696490002"
-  },
   "0c25c5c1cb944314": {
     "company": "ASML",
     "first_seen": "2026-11-03",
@@ -825,12 +821,6 @@
     "first_seen": "2026-08-21",
     "title": "Controls Field Engineer",
     "url": "https://daikinapplied.wd1.myworkdayjobs.com/en-US/Daikin-Careers/job/Elmhurst-IL-60126/Controls-Field-Engineer-I_R001531-1"
-  },
-  "0ea8eae33029f91a": {
-    "company": "Cisco",
-    "first_seen": "2026-08-14",
-    "title": "Software Engineer Embedded/Network Systems II (Full Time) - United States",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Software-Engineer-Embedded-Network-Systems-II--Full-Time----United-States_2000131"
   },
   "0efd2813b9c6fc14": {
     "company": "Astranis",
@@ -1047,12 +1037,6 @@
     "requisition_id": "5473816008",
     "title": "Electrical Engineering Intern - Summer 2027",
     "url": "https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008"
-  },
-  "134dbdf24ba8fab1": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, GNC- '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696124002?gh_jid=8696124002"
   },
   "1389c65d8e2c9d58": {
     "company": "RTX",
@@ -1980,12 +1964,6 @@
     "title": "College Permanent Hire - Embedded Software Engineer for Professional Services",
     "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/USA-San-Diego-CA---WR/College-Permanent-Hire---Embedded-Software-Engineer-for-Professional-Services_9962"
   },
-  "259f071c58f8863e": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "Test Engineer, Propulsion Components (Starship)  ",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8716101002?gh_jid=8716101002"
-  },
   "25cfb20655d06716": {
     "company": "Anduril",
     "first_seen": "2026-08-27",
@@ -2399,12 +2377,6 @@
     "first_seen": "2026-09-14",
     "title": "Manufacturing Engineering Intern - Summer 2027",
     "url": "https://jobs.ashbyhq.com/antares/d953d3f2-0ca8-4f13-ae88-4d0eb714e851"
-  },
-  "2b9bfc9fe5d87c13": {
-    "company": "Medtronic",
-    "first_seen": "2026-08-14",
-    "title": "Quality Engineer I - Memphis, TN",
-    "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Memphis-Tennessee-United-States-of-America/Quality-Engineer-I---Memphis--TN_R74268-1"
   },
   "2be4575a32e9ddb7": {
     "company": "Johnson & Johnson MedTech",
@@ -3261,12 +3233,6 @@
     "title": "Electrical Engineering (Substation) Intern - Winter/Spring 2027",
     "url": "https://zapply.jobs/l/d/oracle-wsp-100882?s=gh-internships-2027"
   },
-  "3bba94266cc9965f": {
-    "company": "Milwaukee Tool",
-    "first_seen": "2026-08-14",
-    "title": "Electrical Engineer I - NPD",
-    "url": "https://tti.wd1.myworkdayjobs.com/en-US/Milwaukee/job/Brookfield-WI/Electrical-Engineer-I---NPD_R75736"
-  },
   "3bd697ff1990dd37": {
     "company": "Emerson Electric",
     "first_seen": "2026-09-11",
@@ -3310,12 +3276,6 @@
     "first_seen": "2026-08-30",
     "title": "SDS Associate / Embedded Software Engineer - 19013",
     "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/SDS-Associate---Embedded-Software-Engineer---19013-_R10239748"
-  },
-  "3ce92a99b52c7fb5": {
-    "company": "Schweitzer Engineering Laboratories",
-    "first_seen": "2026-08-14",
-    "title": "Engineering Intern",
-    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Washington---Pullman/Engineering-Intern_2026-22411"
   },
   "3d02f89c4400c711": {
     "company": "Hewlett Packard Enterprise",
@@ -3419,12 +3379,6 @@
     "requisition_id": "R-551288",
     "title": "Electrical Service Engineer (Entry Level) Minneapolis MN",
     "url": "https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-MN---Minneapolis-Medina-Rd/Medical-Device-Field-Service--Entry-Level--Minneapolis-MN_R-551288"
-  },
-  "3e164f229d1976ea": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696469002?gh_jid=8696469002"
   },
   "3e41edf2f8bf282d": {
     "company": "Varda Space",
@@ -3765,12 +3719,6 @@
     "title": "Electrical Engineering Intern",
     "url": "https://zapply.jobs/l/d/workday-jci-jci-WD30285272?s=gh-internships-2027"
   },
-  "44ea19250df23b66": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696952002?gh_jid=8696952002"
-  },
   "44fc4acc627e4d62": {
     "company": "Schweitzer Engineering Laboratories",
     "first_seen": "2026-10-31",
@@ -3929,12 +3877,6 @@
     "title": "Hardware Engineer I (Intern) - United States",
     "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Hardware-Engineer-I--Intern----United-States_2024535-1"
   },
-  "4767cf1efe24a85e": {
-    "company": "KONE",
-    "first_seen": "2026-08-14",
-    "title": "Engineer, Electronics",
-    "url": "https://kone.wd3.myworkdayjobs.com/en-US/Careers/job/Chennai-ITECKBS/Engineer--Electronics_R0663611"
-  },
   "47690d7512180eed": {
     "company": "Johnson Controls",
     "first_seen": "2026-09-16",
@@ -4057,12 +3999,6 @@
     "first_seen": "2026-09-16",
     "title": "Smart Manufacturing and Automation Intern",
     "url": "https://zapply.jobs/l/d/oracle-texas-instruments-25017994?s=gh-internships-2027"
-  },
-  "497778aa68e7e3a1": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Silicon Engineering",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8706885002?gh_jid=8706885002"
   },
   "497fbd46847ed410": {
     "company": "Northwood Space",
@@ -4796,12 +4732,6 @@
     "title": "2027 Electrical Engineering Intern - Vandenberg CA",
     "url": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10256590?s=gh-internships-2027"
   },
-  "5a21e83682b93306": {
-    "company": "Generac",
-    "first_seen": "2026-08-14",
-    "title": "Intern Firmware Engineering",
-    "url": "https://generac.wd5.myworkdayjobs.com/External/job/Reno-NV---USA/Intern-Firmware-Engineering_JR16149"
-  },
   "5a3cd6ff598e2c02": {
     "company": "The Toro Company",
     "first_seen": "2026-09-10",
@@ -4916,12 +4846,6 @@
     "first_seen": "2026-09-02",
     "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
     "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878"
-  },
-  "5cfda413a75cffc8": {
-    "company": "Applied Materials",
-    "first_seen": "2026-08-14",
-    "title": "2027 Engineer Development Rotation Program - Electrical Engineer I New College Grad - BS or MS (Gloucester, MA)",
-    "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/GloucesterMA/XMLNAME-2027-Engineer-Development-Rotation-Program---Electrical-Engineer-I-New-College-Grad---BS-or-MS--Gloucester--MA-_R2625757-1"
   },
   "5d2978b61fb37e30": {
     "company": "Marvell",
@@ -5041,12 +4965,6 @@
     "requisition_id": null,
     "title": "Test Engineer I",
     "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=d1abaf79-d418-4a03-aa26-016024e848ae"
-  },
-  "5ef7d7d49235325f": {
-    "company": "Applied Intuition",
-    "first_seen": "2026-08-14",
-    "title": "Embedded Software Engineer - New Grad 2027",
-    "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44"
   },
   "5f5201cc26476187": {
     "company": "Zoox",
@@ -5230,12 +5148,6 @@
     "title": "Electrical Engineering (Renewable Transmission Interconnections) Intern \u2013 Summer 2027",
     "url": "https://zapply.jobs/l/d/oracle-wsp-96761?s=gh-internships-2027"
   },
-  "62d96b26d6ffd3f4": {
-    "company": "HP Inc.",
-    "first_seen": "2026-08-14",
-    "title": "HP PageWide Web Press Controls Systems Engineer",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/HP-PageWide-Web-Press-Controls-Systems-Engineer_3164326-2"
-  },
   "6325d67e85f138b0": {
     "company": "Astranis",
     "first_seen": "2026-09-24",
@@ -5268,12 +5180,6 @@
     "first_seen": "2026-09-15",
     "title": "Test & Commissioning Engineer",
     "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/North-Carolina---Charlotte/Commissioning-Engineer_2025-18394"
-  },
-  "6373c823dd3c1abd": {
-    "company": "Generac",
-    "first_seen": "2026-08-14",
-    "title": "Intern- Electrical Engineering",
-    "url": "https://generac.wd5.myworkdayjobs.com/en-US/External/job/Reno-NV---USA/Intern--Electrical-Engineering_JR16148"
   },
   "63ab31d69b1e7de7": {
     "company": "Interstates",
@@ -5320,12 +5226,6 @@
     "requisition_id": null,
     "title": "Intern, RF Analog Circuit Design Engineer",
     "url": "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8213439003?s=gh-internships-2027"
-  },
-  "651d1e7d9542f67a": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Mechanical - '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696986002?gh_jid=8696986002"
   },
   "6566e93bb1668056": {
     "company": "Draper",
@@ -6581,12 +6481,6 @@
     "title": "Electrical Engineer, 2027 Internship",
     "url": "https://jobs.lever.co/humble-robotics/b9822bf4-c77c-42ea-a19f-1280ec3ab763"
   },
-  "808e4ecce4e51232": {
-    "company": "Anduril",
-    "first_seen": "2026-08-14",
-    "title": "Systems Engineer, Space",
-    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5208269007?gh_jid=5208269007"
-  },
   "80a21f96445b69c6": {
     "company": "Danaher / Beckman Coulter",
     "first_seen": "2026-10-20",
@@ -6759,12 +6653,6 @@
     "requisition_id": null,
     "title": "Hardware Engineer Intern",
     "url": "https://go.vansh.nyc/EK"
-  },
-  "841f951527fa8a84": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "Test Engineer, Powertrain Components (Starship)  ",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8716126002?gh_jid=8716126002"
   },
   "842feb73622d9b0c": {
     "company": "SpaceX",
@@ -6980,12 +6868,6 @@
     "first_seen": "2026-09-04",
     "title": "Research & Development Engineer II - On-site",
     "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Memphis-Tennessee-United-States-of-America/Research---Development-Engineer-II---On-site_R76770-1"
-  },
-  "887b37933e8c5acf": {
-    "company": "Epia Neuro",
-    "first_seen": "2026-08-14",
-    "title": "Hardware Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/epianeuro/62d296e8-16c4-4403-8af5-629e97f7f7fe"
   },
   "888c407ea7f5429e": {
     "company": "Rockwell Automation",
@@ -7414,12 +7296,6 @@
     "requisition_id": null,
     "title": "Summer Intern - Advanced Manufacturing Engineering \u2013 Electrical Engineering",
     "url": "https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Carmel-IN/Summer-Intern---Advanced-Manufacturing-Engineering---Electrical-Engineering_JR37429-1"
-  },
-  "907ded5bdc2c0df0": {
-    "company": "K2 Space",
-    "first_seen": "2026-08-14",
-    "title": "Harness Design Engineer ",
-    "url": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5389922008"
   },
   "90a936a99578c296": {
     "company": "Marvell",
@@ -7984,12 +7860,6 @@
     "requisition_id": null,
     "title": "Intern-Engineering (Power Electronics)",
     "url": "https://zapply.jobs/l/d/workday-microchiphr-external-R4971-26?s=gh-internships-2027"
-  },
-  "9dadd6b8c1b94efc": {
-    "company": "Generac",
-    "first_seen": "2026-08-14",
-    "title": "Intern Firmware Engineering",
-    "url": "https://generac.wd5.myworkdayjobs.com/en-US/External/job/Reno-NV---USA/Intern-Firmware-Engineering_JR16149"
   },
   "9dc7b7c23f831a50": {
     "company": "WSP",
@@ -8731,12 +8601,6 @@
     "title": "Associate Manufacturing Test Engineer (2nd shift)",
     "url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAG10-ALC-HQ-1025-Cobb-Place-Boulevard-Kennesaw-GA-30145-USA/Associate-Manufacturing-Test-Engineer--2nd-shift-_30220970"
   },
-  "ab89f1233bcfe8a2": {
-    "company": "Vast",
-    "first_seen": "2026-08-14",
-    "title": "Controls and Automation Engineer II",
-    "url": "https://boards.greenhouse.io/vast/jobs/4705164006?gh_jid=4705164006"
-  },
   "aba7a86289bbeebd": {
     "company": "RTX",
     "first_seen": "2026-09-29",
@@ -9456,12 +9320,6 @@
     "requisition_id": null,
     "title": "Co-op, R&D Electrical Engineering: January - June 2027 (Hybrid)",
     "url": "https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-18618?s=gh-internships-2027"
-  },
-  "bb6e77cf877bd1c3": {
-    "company": "Abbott",
-    "first_seen": "2026-08-14",
-    "title": "Instrumentation/Automation Service Engineer I",
-    "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Wisconsin---Madison/Equipment-Automation-Engineer-I_35000253-1"
   },
   "bbbeed3a1cfbb211": {
     "company": "VIAVI Solutions",
@@ -10237,12 +10095,6 @@
     "title": "ASIC Engineer - Early Career",
     "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/ASIC-Engineer---Early-Career_R70802"
   },
-  "cc98700605248ec4": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, GNC- '26/'27 (Starlink)",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8696105002?gh_jid=8696105002"
-  },
   "ccda3ef926e8e415": {
     "company": "Alarm.com",
     "first_seen": "2026-10-21",
@@ -10474,12 +10326,6 @@
     "first_seen": "2026-09-11",
     "title": "Digital Design Intern - Spring 2027",
     "url": "https://zapply.jobs/l/d/workday-nxp-careers-R-10065537?s=gh-internships-2027"
-  },
-  "d0ad8b1c931a046e": {
-    "company": "Applied Intuition",
-    "first_seen": "2026-08-14",
-    "title": "Embedded Software Engineer - New Grad (2027)",
-    "url": "https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44"
   },
   "d0af09f6db02d7fd": {
     "company": "SpaceX",
@@ -11528,12 +11374,6 @@
     "title": "Process Engineer II",
     "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Tempe-Arizona-United-States-of-America/Process-Engineer-II_R74434-1"
   },
-  "e559e95687f6ac7a": {
-    "company": "Zoox",
-    "first_seen": "2026-08-14",
-    "title": "Contract Student Worker Automation & Behavioral Science Engineer",
-    "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e"
-  },
   "e567b9e65e86069d": {
     "company": "SpaceX",
     "first_seen": "2026-08-26",
@@ -11592,6 +11432,13 @@
     "requisition_id": "R80747",
     "title": "Test Engineer II - ENT - Jacksonville, FL (Onsite)",
     "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Jacksonville-Florida-United-States-of-America/Test-Engineer-II---ENT---Jacksonville--FL--Onsite-_R80747-2"
+  },
+  "e6a2fe71b17820f4": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-13",
+    "requisition_id": "8706413002",
+    "title": "Avionics Test Engineer (Starship)  ",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8706413002?gh_jid=8706413002"
   },
   "e6dda270e74b72aa": {
     "company": "Medtronic",
@@ -11704,12 +11551,6 @@
     "requisition_id": "fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406",
     "title": "Hardware Reliability & Test Engineering Intern",
     "url": "https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406"
-  },
-  "e9731863501f1b68": {
-    "company": "Rivian and Volkswagen Group Technologies",
-    "first_seen": "2026-08-14",
-    "title": "Electrical Design Engineering Intern",
-    "url": "https://jobs.ashbyhq.com/rivianvw.tech/e93841e0-d1b4-484e-a1e7-6ac494c9868c"
   },
   "e977b2fa58d76127": {
     "company": "Medtronic",
@@ -11901,12 +11742,6 @@
     "requisition_id": null,
     "title": "Electrical Engineering Intern",
     "url": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-24188"
-  },
-  "ecfcb250c954832f": {
-    "company": "SpaceX",
-    "first_seen": "2026-08-14",
-    "title": "New Graduate Engineer, Silicon Engineering",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8706884002?gh_jid=8706884002"
   },
   "ed15731dd5e5cfac": {
     "company": "Schweitzer Engineering Laboratories",
